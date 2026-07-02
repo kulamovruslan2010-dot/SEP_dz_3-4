@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FactorialClient/FactorialClient.csproj" />
+  <Project Path="SEP_dz_3-4/SEP_dz_3-4.csproj" />
+</Solution>
